@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MI PRIMERA PAGINA WEB WIII XD</title>
+
+    <!-- Tipografía bonita (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+      /* Reset básico */
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body { margin: 0; font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+      /* Fondo: usa una imagen llamada "fondo1.jpg" en la misma carpeta */
+      body {
+        /* color de respaldo por si no carga la imagen */
+        background: linear-gradient(120deg, #0f172a, #1e293b);
+        background-attachment: fixed;
+      }
+      body::before {
+        content: "";
+        position: fixed; inset: 0;
+        background: url("Fondos/fondo1.jpg") center / cover no-repeat fixed;
+        filter: brightness(0.7) saturate(1.1);
+        z-index: -2;
+      }
+      /* capa sutil para mejorar contraste del texto */
+      body::after {
+        content: "";
+        position: fixed; inset: 0;
+        background: radial-gradient(60vw 60vh at 50% 20%, rgba(255,255,255,0.10), rgba(0,0,0,0.55));
+        z-index: -1;
+      }
+
+      .page {
+        min-height: 100dvh; display: grid; place-items: center; padding: 32px;
+      }
+
+      .card {
+        width: min(880px, 92vw);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(255,255,255,0.25);
+        border-radius: 24px; padding: 36px 32px; color: #f8fafc;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+      }
+
+      h1 {
+        margin: 0 0 12px; font-size: clamp(28px, 6vw, 56px); line-height: 1.05; letter-spacing: 0.5px; font-weight: 800;
+        background: linear-gradient(90deg, #e0e7ff, #c7d2fe, #f5d0fe);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+        text-shadow: 0 2px 30px rgba(255,255,255,0.15);
+      }
+      p {
+        margin: 14px 0; font-size: clamp(16px, 2.3vw, 20px); line-height: 1.7; color: #e5e7eb;
+      }
+      .firma {
+        margin-top: 22px; font-weight: 600; letter-spacing: 0.2px; color: #f1f5f9;
+      }
+      .badge {
+        display: inline-block; padding: 6px 12px; border-radius: 999px;
+        background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28);
+        font-size: 12px; letter-spacing: 0.6px; text-transform: uppercase;
+      }
+      footer { margin-top: 18px; opacity: 0.95; }
+
+      /* Accesibilidad: alto contraste cuando el usuario lo pide */
+      @media (prefers-contrast: more) {
+        .card { background: rgba(0,0,0,0.65); border-color: #ffffff; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <article class="card" role="article" aria-label="Presentación de mi primera página web">
+        <div class="badge" aria-hidden="true">Proyecto personal</div>
+        <h1>MI PRIMERA PAGINA WEB WIII XD</h1>
+        <p>
+          Es mi primera vez haciendo esto y publicándolo en la web, <strong>gentita</strong>,
+          así que no se sorprendan 😄. Aún me falta mucho por aprender y mejorar en programación,
+          pero con esto <strong>doy inicio</strong> a la creación de sitios web.
+        </p>
+        <p>
+          Se vienen cositas chéveres que se pueden construir con esto, jajaj XD.
+          ¡Deseénme suerte quienes lean esto! La verdad, estoy con todas las ganas de seguir
+          practicando y llegar lejos.
+        </p>
+        <footer class="firma">Atentamente: <em>Programador Maicol</em> — <time datetime="2025-05-26">26/05</time></footer>
+      </article>
+    </main>
+  </body>
+</html>
